@@ -10,13 +10,13 @@ require('telescope').setup {
         preview_width = 0.65,
       },
     },
-  },
-  file_ignore_patterns = {
-    'node_modules',
-    '%.git',
-    'dist',
-    'build',
-    'Fonts',
+    file_ignore_patterns = {
+      'node_modules',
+      '%.git',
+      'dist',
+      'build',
+      'Fonts',
+    },
   },
   pickers = {
     width = 0.3,

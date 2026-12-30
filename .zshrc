@@ -111,3 +111,7 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
 bindkey -s ^f "tmux-sessionizer\n"
+
+export PATH="$HOME/.npm-global/bin:$PATH"
+
+alias re_dev='curl -X POST http://ec2.dev.policy.intranet.widegroup.eu/instances/reboot -d '\''{"name":"POLICY-TEST-POLICY-D13-DEV-1"}'\'''

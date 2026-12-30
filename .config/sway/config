@@ -64,6 +64,7 @@ bindsym XF86AudioMicMute exec --no-startup-id pactl set-source-mute @DEFAULT_SOU
 floating_modifier $mod
 bindsym $mod+p exec swaymsg "output 'HDMI-A-1' dpms off" && swaylock -i ~/Pictures/waffle.jpg && swaymsg "output 'HDMI-A-1' dpms on"
 bindsym $mod+o exec swaymsg "output 'HDMI-A-1' dpms on"
+bindsym $mod+i exec swaymsg "output 'HDMI-A-1' dpms off"
 
 # start a terminal
 bindsym $mod+Return exec kitty
